@@ -160,7 +160,8 @@ Este paso corresponde a: paso 9 generación de gráfico con bokeh.
 ## 4.1 Breve descripción de las visualizaciones generadas 
 
 Fig. 1. Uso de Matplotlib 
-![](https://github.com/KettyR7/Trabajo-Final/blob/main/img/matplotlib.jpeg)
+
+![](https://github.com/KettyR7/Trabajo-Final/blob/main/img/matplotlib.png)
 
 La figura 1, determina el porcentaje de población según el género que accede al proceso de admisión entre los años 2013 y 2022, identificandose que la población femenina tiene mayor incidencia en ingresar a realizar sus estudios. 
 
@@ -170,6 +171,7 @@ Fig. 2. Uso de PyGWalker
 La figura 2 la herramienta de visualización permite la creación de gráficos según las variables que desee seleccionar en este caso vemos el número de accesos que han tenido los aspirantes a la plataforma para el registro de admisión, en la que se refleja el menor número de accesos recae en la carrera de Educación Física y Deporte para ambos géneros, así como la que de mayor demanda en el género masculino para la carrera de Ing. Civil y en género femenino la carrera de Enfermería. 
 
 Fig. 3. Uso de Bokeh 
+
 ![](https://github.com/KettyR7/Trabajo-Final/blob/main/img/bokeh.jpeg)
 
 La imagen 3 muestra las 10 carreras con mayor demanda identificados en el dataset generado por el agrupamiento de carreras, visualizándose que la de mayores incidencias es la carrera de Administración de Empresas y la de menor es la carrera de Educación Básica en los periodos del 2013 al 2022 en una población de 21149 personas que se inscribieron en el proceso de admisión. 
