@@ -46,79 +46,53 @@ El dataset usado en el proyecto corresponde a la información recolectada entre 
 
 ## Descripción de los pasos realizados en el proyecto  
 
-Pasos para genera la base de datos sql 
+### Pasos para genera la base de datos sql 
 
   
 
-Paso 1: Importar Librerías 
+### Paso 1: Importar Librerías 
 
 Se importan las librerías necesarias para manejar datos (pandas), bases de datos SQLite (sqlite3) y manipular archivos (os). 
 
-  
-
-  
-
-Paso 2: Cargar el archivo CSV como DataFrame 
+### Paso 2: Cargar el archivo CSV como DataFrame 
 
 Se carga el archivo CSV ubicado en la carpeta 'data' y se convierte en un DataFrame de pandas. 
 
-  
-
-  
-
-Paso 3: Seleccionar columnas H a O (índices 7 a 14) 
+### Paso 3: Seleccionar columnas H a O (índices 7 a 14) 
 
 Se extraen las columnas H a O (índices 7 al 14) del DataFrame original para trabajar solo con esa parte de los datos. 
 
-  
-
-Paso 4: Guardar columnas H-O en base de datos SQLite 
+### Paso 4: Guardar columnas H-O en base de datos SQLite 
 
 Se establece la ruta y nombre de una base de datos SQLite donde se almacenarán las columnas H-O. 
 
-    
-
-Paso 5: Guardar columnas A a G en un nuevo archivo CSV 
+### Paso 5: Guardar columnas A a G en un nuevo archivo CSV 
 
 Se separan las columnas A a G del DataFrame y se guardan en un nuevo archivo CSV llamado Data2.csv. 
 
-  
+### Pasos en el archivo Main 
 
-Pasos en el archivo Main 
-
-  
-
-Paso 1: Importación de librerías 
+### Paso 1: Importación de librerías 
 
 Este paso corresponde a: paso 1 importación de librerías. 
 
-  
-
-Paso 2: Cargamos Data2.csv 
+### Paso 2: Cargamos Data2.csv 
 
 Este paso corresponde a: paso 2 cargamos data2.csv. 
 
-  
-
-Paso 3: Cargamos data_2.db de la base de datos sql 
+### Paso 3: Cargamos data_2.db de la base de datos sql 
 
 Este paso corresponde a: paso 3 cargamos data_2.db de la base de datos sql. 
 
-  
-
-Paso 4: Unimos las 2 bases de datos 
+### Paso 4: Unimos las 2 bases de datos 
 
 Este paso corresponde a: paso 4 unimos las 2 bases de datos. 
 
-  
-
-Paso 5: Visualizamos la cantidad de campos nulos 
+### Paso 5: Visualizamos la cantidad de campos nulos 
 
 Este paso corresponde a: visualizamos la cantidad de campos nulos. 
 
-  
-
-Paso 6: Tomamos un estudiante de muestra y procedemos a crear datos random 
+### Paso 6: Tomamos un estudiante de muestra y procedemos a crear datos random 
 
 para ir realizando los cambios al dataframe y no perder la mayoría de los datos 
 
@@ -126,93 +100,64 @@ Este paso corresponde a: tomamos un estudiante de muestra y procedemos a crear d
 
 para ir realizando los cambios al dataframe y no perder la mayoría de los datos. 
 
-  
-
-Paso 7: Cambiamos fechas de nacimiento con valores NUll a valores random 
+### Paso 7: Cambiamos fechas de nacimiento con valores NUll a valores random 
 
 Este paso corresponde a: cambiamos fechas de nacimiento con valores null a valores random. 
 
-  
-
-Paso 8: Remplazamos valores nulos por valores random de provincias 
+### Paso 8: Remplazamos valores nulos por valores random de provincias 
 
 Este paso corresponde a: remplazamos valores nulos por valores random de provincias. 
 
-  
-
-Paso 9: Remplazamos cantones 
+### Paso 9: Remplazamos cantones 
 
 Este paso corresponde a: remplazamos cantones. 
 
-  
-
-Paso 10: Cambiamos la nacionalidad a ecuatoriana si es nulo el campo o si es diferente a la palabra “Ecuatoriana” 
+### Paso 10: Cambiamos la nacionalidad a ecuatoriana si es nulo el campo o si es diferente a la palabra “Ecuatoriana” 
 
 Este paso corresponde a: cambiamos la nacionalidad a ecuatoriana si es nulo el campo o si es diferente a la palabra ecuatoriana. 
 
-  
-
-Paso 11: Cambiamos el género de F y M a Femenino y Masculino respectivamente 
+### Paso 11: Cambiamos el género de F y M a Femenino y Masculino respectivamente 
 
 Este paso corresponde a: cambiamos el género de f y m a femenino y masculino respectivamente. 
 
-  
-
-Paso 12: Eliminamos las filas vacías de genero 
+### Paso 12: Eliminamos las filas vacías de genero 
 
 Este paso corresponde a: eliminamos las filas vacías de género. 
 
-  
-
-Paso 13: Cambiamos todas las columnas a mayúsculas 
+### Paso 13: Cambiamos todas las columnas a mayúsculas 
 
 Este paso corresponde a: cambiamos todas las columnas a mayúsculas. 
 
-  
-
-Paso 14: Eliminamos Espacios en blanco Iniciales y finales 
+### Paso 14: Eliminamos Espacios en blanco Iniciales y finales 
 
 Este paso corresponde a: eliminamos espacios en blanco iniciales y finales. 
 
-  
-
-Paso 15: Generamos un dataFrame antes de guardar el archivo final 
+### Paso 15: Generamos un dataFrame antes de guardar el archivo final 
 
 Este paso corresponde a: paso 5 generamos un dataframe antes de guardar el archivo final. 
 
-  
-
-Paso 16: Generamos la ruta parquet y la leemos 
+### Paso 16: Generamos la ruta parquet y la leemos 
 
 Este paso corresponde a: paso 6 generamos la ruta parquet y la leemos. 
 
-  
-
-Paso 17: Instalamos polar e importamos una variable matplotlib y polars 
+### Paso 17: Instalamos polar e importamos una variable matplotlib y polars 
 
 Este paso corresponde a: paso 7 instalamos polar e importamos una variable matplotlib y polars. 
 
-  
-
-Paso 18: Creación de gráfico matplotlib 
+### Paso 18: Creación de gráfico matplotlib 
 
 Este paso corresponde a: creación de gráfico matplotlib. 
 
-  
-
-Paso 19: Uso de PyGWalker 
+### Paso 19: Uso de PyGWalker 
 
 Este paso corresponde a: paso 8 uso de pygwalker. 
 
-  
-
-Paso 20: Generación de gráfico con Bokeh y realizamos el agrupamiento por carrera 
+### Paso 20: Generación de gráfico con Bokeh y realizamos el agrupamiento por carrera 
 
 Este paso corresponde a: paso 9 generación de gráfico con bokeh. 
-
  
 
-4.1 Breve descripción de las visualizaciones generadas 
+## 4.1 Breve descripción de las visualizaciones generadas 
 
 Fig. 1. Uso de Matplotlib 
 
@@ -226,13 +171,13 @@ Fig. 3. Uso de Bokeh
 
 ImagenLa imagen 3 muestra las 10 carreras con mayor demanda identificados en el dataset generado por el agrupamiento de carreras, visualizándose que la de mayores incidencias es la carrera de Administración de Empresas y la de menor es la carrera de Educación Básica en los periodos del 2013 al 2022 en una población de 21149 personas que se inscribieron en el proceso de admisión. 
 
-Conclusiones  
+## Conclusiones  
 
 El desarrollo de este trabajo nos permitió aplicar de manera estructurada conocimientos fundamentales en ciencia de datos, programación en Python y manejo de bases de datos. A través del entorno Jupyter Lab, se logró importar, limpiar y segmentar datos de un archivo CSV, diferenciando conjuntos relevantes de información mediante la separación por columnas específicas. Posteriormente, estos datos fueron almacenados en distintos formatos: uno en una base de datos SQLite y otro en un nuevo archivo CSV, demostrando habilidades en persistencia de datos. 
 
 Además, se integraron y visualizaron datos provenientes de múltiples fuentes, fomentando la reutilización y escalabilidad del flujo de trabajo. Este tipo de procesamiento conocido por sus siglas en inglés EDA (Exploratory Data Analysis), no solo optimiza tareas repetitivas, sino que también establece una base sólida para análisis posteriores, visualización de datos y toma de decisiones informadas en aprendizaje de máquina. El trabajo realizado refuerza la importancia de dominar herramientas como Pandas, SQLite y JupyterLab en contextos académicos y científicos. 
 
-Bibliografía. 
+## Bibliografía. 
 
 [1] Chen, D. Y. (2017). Pandas for everyone: Python data analysis. Addison-Wesley Professional. https://books.google.es/books?id=7zhDDwAAQBAJ&lpg=PT18&ots=vJvCD8uQqr&dq=pandas%20python&lr&hl=es&pg=PT18#v=onepage&q=pandas%20python&f=false 
 
